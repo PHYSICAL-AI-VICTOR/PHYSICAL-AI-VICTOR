@@ -59,6 +59,7 @@
 
 <details open>
 <summary><strong>현재 주요 활동</strong></summary>
+  
 | 기간 | 경력 |
 | --- | --- |
 | 2024년 7월 ~ | 대한상공회의소 디지털 선도기업 아카데미 두산로보틱스 ROKEY Boot Camp(Physical AI 로보틱스) Tutor |
