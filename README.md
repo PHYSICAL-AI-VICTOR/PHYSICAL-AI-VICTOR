@@ -99,5 +99,5 @@
 | --- | --- | --- |
 | 반도체 공정 실시간 모니터링 및 오염원인 분석 시스템 | 자동차 공정 및 R&D 장비 예지보전 시스템 | Bio 제조 정보 통합 및 품질 예측 시스템 |
 | AI 기반 QMS<br>(품질이상조치, 공정변경 품질 영향도 분석, Traceability 분석 고도화) | 고숙련자 작업 노하우 디지털 라이브러리 AI 플랫폼 개발 | 냉연강판 품질 원인 빅데이터 분석  |
-| 반도체FAB 이동형 환경분석 및 조기경보시스템 | R&D Test Facility 고장 예측 및 선제대응 시스템 | 메가허브 물류센터 예지보전 시스템 |
+| FAB 이동형 환경분석 및 조기경보시스템 | R&D Test Facility 고장 예측 및 선제대응 시스템 | 메가허브 물류센터 예지보전 시스템 |
 | 디스플레이 OLED 공정 자동화 <br>(Cognex Computer Vision, Robot, AMR, Servo, PLC) | 실차 시험실 Wind Tunnel Test Facility제어시스템 고도화 | 철강 공정 Digital Infra 설계 컨설팅 |
