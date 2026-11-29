@@ -11,8 +11,9 @@
 
 ## 강의 분야
 - Physical AI and VLM/VLA
+- 강화학습·모방학습
 - ROS(Robot Operating System)
-- Computer Vision
+- 인공지능 & Computer Vision
 - 음성 명령과 객체 인식을 활용한 로봇 프로젝트
 - 로봇·AI 기술 교육 및 프로젝트 멘토링
 - Python, Embedded(C/C++), Java, Database
