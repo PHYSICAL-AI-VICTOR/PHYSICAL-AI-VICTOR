@@ -11,7 +11,7 @@
 
 ---
 
-## A. 강의 분야
+### A. 강의 분야
 - Physical AI and VLM/VLA
 - 강화학습·모방학습
 - ROS(Robot Operating System)
