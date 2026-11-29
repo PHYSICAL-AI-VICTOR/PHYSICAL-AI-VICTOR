@@ -14,7 +14,7 @@
 ### A. 강의 분야
 - Physical AI and VLM/VLA
 - 강화학습·모방학습
-- ROS(Robot Operating System)
+- ROS(Robot Operating System) & Robotics
 - 인공지능 & Computer Vision
 - 음성 명령과 객체 인식을 활용한 로봇 프로젝트
 - 로봇·AI 기술 교육 및 프로젝트 멘토링
@@ -30,7 +30,7 @@
 - **AI기반 QMS(품질이상조치, 공정변경 품질 영향도 분석, Tracebililty 분석 고도화)**
 - **자동차 공정 및 R&D 장비 예지보전 시스템**
 - **메가허브 물류센터 예지보전 시스템**
-- **엔지니어 작업 노하우 디지털 라이브러리 관리 AI 플랫폼 개발**
+- **고숙련자 작업 노하우 디지털 라이브러리 AI 플랫폼 개발**
 
 ---
 
