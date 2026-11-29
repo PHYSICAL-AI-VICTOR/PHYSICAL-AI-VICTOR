@@ -58,7 +58,19 @@
   - 데이터분석준전문가(ADsP)
 
 <details open>
-<summary><strong>현재 경력</strong></summary>
+<summary><strong>현재 주요 활동</strong></summary>
+
+| 경력 | 기간 |
+| --- | --- |
+| 대한상공회의소 디지털 선도기업 아카데미 두산로보틱스 ROKEY Boot Camp(Physical AI 로보틱스) Tutor | 2024년 7월 ~ |
+| 한국기술교육대학교 능력개발교육원 보수교육 AI 교육과정 개발자 | 2026년 9월 ~ |
+| 한국산업인력공단 중소기업AI훈련확산센터 AI 훈련코치(캐럿글로벌) | 2026년 4월 ~ |
+| 데이터코어 대표 | 2023년 ~ |
+
+</details>
+
+<details open>
+<summary><strong>강의 경력</strong></summary>
 
 | 경력 | 기간 |
 | --- | --- |
@@ -68,3 +80,4 @@
 | 한국산업인력공단 중소기업AI훈련확산센터 AI 훈련코치(캐럿글로벌) | 2026년 4월 ~ 현재 |
 
 </details>
+
