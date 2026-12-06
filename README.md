@@ -16,7 +16,7 @@
 - 인공지능 & Computer Vision
 - 음성 명령과 객체 인식을 활용한 로봇 프로젝트
 - 로봇·AI 기술 교육 및 프로젝트 멘토링
-- Python, Embedded(C/C++), Java, Database, HTML/CSS/JS
+- Python, Embedded(C/C++), Java, SQL/NoSQL, HTML/CSS/JS
 - AX & DX, Digital Twin, Smart Logistics and Smart Factory
 
 ---
